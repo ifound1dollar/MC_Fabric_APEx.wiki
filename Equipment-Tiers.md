@@ -4,8 +4,8 @@ NOTE: Each section below outlines the basic features of the tier, as well as not
 
 ***
 
-# BRONZE (early-game)
-Bronze equipment, crafted from Copper and Tin, is and early-game tier meant to be a direct alternative to Iron with the goal of alleviating Iron shortages early in the game. Bronze equipment includes all tools, weapons, and armors available as Iron.
+# Bronze
+[Early-game] Bronze equipment, crafted from Copper and Tin, is and early-game tier meant to be a direct alternative to Iron with the goal of alleviating Iron shortages early in the game. Bronze equipment includes all tools, weapons, and armors available as Iron.
 
 **Stats**
 * Identical to Iron
@@ -15,8 +15,8 @@ Bronze equipment, crafted from Copper and Tin, is and early-game tier meant to b
 
 ***
 
-# GILDED BRONZE (mid-game)
-Gilded Bronze equipment is a direct upgrade from Bronze that comes with a handful of improvements to every stat. It is on a slightly lower power level than Diamond but is also highly useful in the Nether.
+# Gilded Bronze
+[Mid-game] Gilded Bronze equipment is a direct upgrade from Bronze that comes with a handful of improvements to every stat. It is on a slightly lower power level than Diamond but is also highly useful in the Nether.
 
 **Stats**
 * Primary stats (durability, damage, mining level, etc.) land roughly between Iron and Diamond equipment
@@ -28,8 +28,8 @@ Gilded Bronze equipment is a direct upgrade from Bronze that comes with a handfu
 
 ***
 
-# COBALT-STEEL (end-game)
-Cobalt-Steel is a powerful end-game equipment tier designed to prioritize speed over damage. It is one of three new end-game equipment tiers.
+# Cobalt-Steel
+[End-game] Cobalt-Steel is a powerful end-game equipment tier designed to prioritize speed over damage. It is one of three new end-game equipment tiers.
 
 **Stats**
 * Tools and weapons are significantly faster than Netherite but deal slightly less damage to compensate
@@ -47,8 +47,8 @@ Cobalt-Steel is a powerful end-game equipment tier designed to prioritize speed 
 
 ***
 
-# INFUSED GEMSTONE (end-game)
-Infused Gemstone is a powerful end-game equipment tier designed to be highly enchantable. It is one of three new end-game equipment tiers.
+# Infused Gemstone
+[End-game] Infused Gemstone is a powerful end-game equipment tier designed to be highly enchantable. It is one of three new end-game equipment tiers.
 
 **Stats**
 * Tools and weapons are slightly faster than Netherite
@@ -67,8 +67,8 @@ Infused Gemstone is a powerful end-game equipment tier designed to be highly enc
 
 ***
 
-# TUNGSTEN-CARBIDE (end-game)
-Tungsten-Carbide is a powerful end-game equipment tier designed to prioritize damage and durability over speed. It is one of three new end-game equipment tiers.
+# Tungsten-Carbide
+[End-game] Tungsten-Carbide is a powerful end-game equipment tier designed to prioritize damage and durability over speed. It is one of three new end-game equipment tiers.
 
 **Stats**
 * Tools and weapons are very slow but deal significantly more damage than Netherite (slower than Diamond)
@@ -86,7 +86,7 @@ Tungsten-Carbide is a powerful end-game equipment tier designed to prioritize da
 
 ***
 
-# TABLES - EQUIPMENT DATA
+# TABLES - Equipment Data
 Below are three tables detailing each equipment item of all vanilla and new APEx equipment tiers. Vanilla tiers have a dull gray background, while each new APEx tier has a distinctly colored background that corresponds to its visual representation in-game.
 
 ![tools weapons general](https://github.com/ifound1dollar/MC_Fabric_APEx/assets/70394552/abab5ca1-d1a5-4698-b1d5-b39f6aa9d71a)
