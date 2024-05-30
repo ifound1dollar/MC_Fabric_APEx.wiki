@@ -4,11 +4,9 @@
 * Uncommon frequency (like Gold), found between y = -48 and y = 32, in veins up to size 3
 * Used to craft Steel, which is used for recipes and the Cobalt-Steel upgrade process
 
-
 **Phosphate Ore**
 * Very common frequency (like Coal), found between y = -16 and y = 80, in veins up to size 7
 * Used to craft Fertilizer (Bone Meal substitute) and Gunpowder
-
 
 **Ruby Ore**
 * Very rare frequency (like Emerald), found only below y = -16, in small veins up to size 2
