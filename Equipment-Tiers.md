@@ -93,4 +93,4 @@ Below are three tables detailing each equipment item of all vanilla and new APEx
 
 ![tools weapons attack damage attack speed](https://github.com/ifound1dollar/MC_Fabric_APEx/assets/70394552/0aa35d0d-4b87-4b7e-8988-5b316ba37fe4)
 
-![armor general](https://github.com/ifound1dollar/MC_Fabric_APEx/assets/70394552/dc726fc6-09bc-47d1-bdd2-1355b35408bc)
+![armor general](https://github.com/ifound1dollar/MC_Fabric_APEx/assets/70394552/08378b03-63ed-4ea0-8994-66b3ff152262)
