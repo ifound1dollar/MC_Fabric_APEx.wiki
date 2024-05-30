@@ -1,3 +1,24 @@
+![main overview with text](https://github.com/ifound1dollar/MC_Fabric_APEx/assets/70394552/4e20444a-6a06-4ff8-8d70-f8a6619c098e)
+
+
 Welcome to the MC_Fabric_APEx wiki!
 
-# Wiki coming soon.
+# Table of Contents
+
+## [Getting Started](LINK)
+
+## [Blocks](LINK)
+* [Ores](LINK)
+* [Decorative/Storage](LINK)
+
+## [Equipment Tiers](LINK)
+* [Summary](LINK)
+* [Data Tables](LINK)
+
+## [Items](LINK)
+* [Basic Materials](LINK)
+* [Upgrade Materials & Templates](LINK)
+* [Battleaxes/Paxels](LINK)
+* [Bows/Crossbows](LINK)
+* [Misc. Items](LINK)
+* [Trophy Items](LINK)
