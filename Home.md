@@ -22,3 +22,7 @@ Welcome to the MC_Fabric_APEx wiki!
 * [Bows/Crossbows](LINK)
 * [Misc. Items](LINK)
 * [Trophy Items](LINK)
+
+## [Mobs](LINK)
+* [Mysterious Specter](LINK)
+* [Obsidian Golem](LINK)
