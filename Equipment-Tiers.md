@@ -33,8 +33,7 @@ Cobalt-Steel is a powerful end-game equipment tier designed to prioritize speed 
 
 ### Stats
 * Tools and weapons are significantly faster than Netherite but deal slightly less damage to compensate
-* Armor has slightly less toughness than Netherite (but more than Diamond)
-* All equipment is more enchantable than Netherite
+* All equipment is mildly more enchantable than Netherite
 
 ### Special Characteristics
 * Cobalt-Steel Pickaxes and Paxels can instant-mine Stone with Efficiency V (Haste II not required), and can instant-mine Deepslate with Efficiency V and Haste II
@@ -53,7 +52,7 @@ Infused Gemstone is a powerful end-game equipment tier designed to be highly enc
 
 ### Stats
 * Tools and weapons are slightly faster than Netherite
-* Armor has slightly less toughness and knockback resistance than Netherite (but more than Diamond)
+* Armor has slightly less knockback resistance than Netherite (but more than Diamond)
 * All equipment has very high enchantability
 
 ### Special Characteristics
@@ -94,4 +93,4 @@ Below are three tables detailing each equipment item of all vanilla and new APEx
 
 ![tools weapons attack damage attack speed](https://github.com/ifound1dollar/MC_Fabric_APEx/assets/70394552/0aa35d0d-4b87-4b7e-8988-5b316ba37fe4)
 
-![armor general](https://github.com/ifound1dollar/MC_Fabric_APEx/assets/70394552/3f50b53a-01a2-4b5d-a7d2-5acdb563661e)
+![armor general](https://github.com/ifound1dollar/MC_Fabric_APEx/assets/70394552/dc726fc6-09bc-47d1-bdd2-1355b35408bc)
