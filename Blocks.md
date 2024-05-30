@@ -1,4 +1,4 @@
-# ORE BLOCKS
+# Ore Blocks
 
 **Cobalt Ore**
 * Uncommon frequency (like Gold), found between y = -48 and y = 32, in veins up to size 3
@@ -26,7 +26,7 @@
 
 ***
 
-# DECORATIVE/STORAGE BLOCKS
+# Decorative / Storage Blocks
 **(Decorative) Amethyst Block**
 * Crafted from Amethyst Shard (9)
 
