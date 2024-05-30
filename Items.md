@@ -105,3 +105,49 @@ Five new smithing upgrade materials/ingredients, and four new corresponding smit
 * Template for Tungsten-Carbide smithing upgrade
 * Can rarely be found in naturally-generating loot chests
 * Can be crafted using a Basic Upgrade Template or by using itself to make a copy
+
+***
+
+# BATTLEAXES/PAXELS
+Two new equipment item types have been introduced: The Battleaxe and the Paxel.
+* The Battleaxe has identical stats to the Axe (slow but deals massive damage), but is explicitly a weapon instead of a tool/weapon hybrid. The Battleaxe receives weapon enchantments directly from an Enchanting Table (excluding Sweeping Edge), and does not take double durability damage when used as a weapon (the Axe does).
+* The Paxel is a tool that combines the functionality of the Axe, Hoe, Pickaxe, and Shovel into one all-purpose tool type. It strikes a balance in attack speed and damage between the four, but is designed as a tool rather than a weapon. It behaves like any other mining tool, receiving mining tool enchantments from an Enchanting Table.
+
+Battleaxes and Paxels are only available in the late-to-end-game equipment tiers:
+* Diamond
+* Cobalt-Steel
+* Infused Gemstone
+* Netherite
+* Tungsten-Carbide
+
+***
+
+# BOWS/CROSSBOWS
+Bows and Crossbows can finally be upgraded to any of the three new endgame equipment tiers using the same smithing upgrade process as other equipment items. They are directly upgraded from the vanilla Bow and Crossbow items.
+
+### Cobalt-Steel Bow/Crossbow
+* Fired arrows deal 50% more damage and Slow the target
+
+### Infused Gemstone Bow/Crossbow
+* Fired arrows deal 50% more damage and Wither the target
+
+### Tungsten-Carbide Bow/Crossbow
+* Fired arrows deal 50% more damage and Weaken the target
+
+***
+
+# MISC. ITEMS
+### Fertilizer
+* Produced by crafting Phosphate Powder (1) + Rotten Flesh (1) -> Fertilizer (2)
+* Is a direct alternative to Bone Meal, with the same functionality
+
+***
+
+# TROPHY ITEMS
+Each new boss Mob introduced will drop a unique trophy item if specific circumstances are met when slain.
+
+### Obsidian Dust
+* Drops from the Obsidian Golem if slain using a Tungsten-Carbide Battleaxe enchanted with Sharpness V
+
+### Ominous Letter
+* Drops from the Mysterious Specter if slain using a Cobalt-Steel, Infused Gemstone, Netherite, or Tungsten-Carbide Hoe
