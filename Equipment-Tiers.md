@@ -90,11 +90,8 @@ Tungsten-Carbide is a powerful end-game equipment tier designed to prioritize da
 # TABLES - EQUIPMENT DATA
 Below are three tables detailing each equipment item of all vanilla and new APEx equipment tiers. Vanilla tiers have a dull gray background, while each new APEx tier has a distinctly colored background that corresponds to its visual representation in-game.
 
-### TOOLS/WEAPONS - GENERAL
 ![tools weapons general](https://github.com/ifound1dollar/MC_Fabric_APEx/assets/70394552/abab5ca1-d1a5-4698-b1d5-b39f6aa9d71a)
 
-### TOOLS/WEAPONS - [ATTACK DAMAGE | ATTACK SPEED]
 ![tools weapons attack damage attack speed](https://github.com/ifound1dollar/MC_Fabric_APEx/assets/70394552/0aa35d0d-4b87-4b7e-8988-5b316ba37fe4)
 
-### ARMOR - GENERAL
 ![armor general](https://github.com/ifound1dollar/MC_Fabric_APEx/assets/70394552/3f50b53a-01a2-4b5d-a7d2-5acdb563661e)
