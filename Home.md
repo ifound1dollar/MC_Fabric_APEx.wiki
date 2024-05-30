@@ -23,8 +23,8 @@ Welcome to the MC_Fabric_APEx wiki!
 ## [Items](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Items)
 * [Basic Materials](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Items#basic-material-items)
 * [Upgrade Materials & Templates](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Items#upgrade-materials--templates)
-* [Battleaxes/Paxels](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Items#battleaxespaxels)
-* [Bows/Crossbows](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Items#bowscrossbows)
+* [Battleaxes/Paxels](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Items#battleaxes--paxels)
+* [Bows/Crossbows](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Items#bows--crossbows)
 * [Misc. Items](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Items#misc-items)
 * [Trophy Items](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Items#trophy-items)
 
