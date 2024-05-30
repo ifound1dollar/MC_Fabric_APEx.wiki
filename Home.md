@@ -13,11 +13,11 @@ Welcome to the MC_Fabric_APEx wiki!
 * [Decorative/Storage](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Blocks#decorative--storage-blocks)
 
 ## [Equipment Tiers](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Equipment-Tiers)
-* [Bronze](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Equipment-Tiers#bronze-early-game)
-* [Gilded Bronze](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Equipment-Tiers#gilded-bronze-mid-game)
-* [Cobalt-Steel](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Equipment-Tiers#cobalt-steel-end-game)
-* [Infused Gemstone](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Equipment-Tiers#infused-gemstone-end-game)
-* [Tungsten-Carbide](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Equipment-Tiers#tungsten-carbide-end-game)
+* [Bronze](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Equipment-Tiers#bronze)
+* [Gilded Bronze](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Equipment-Tiers#gilded-bronze)
+* [Cobalt-Steel](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Equipment-Tiers#cobalt-steel)
+* [Infused Gemstone](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Equipment-Tiers#infused-gemstone)
+* [Tungsten-Carbide](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Equipment-Tiers#tungsten-carbide)
 * [Data Tables](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Equipment-Tiers#tables---equipment-data)
 
 ## [Items](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Items)
