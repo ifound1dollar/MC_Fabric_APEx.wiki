@@ -18,7 +18,7 @@ Welcome to the MC_Fabric_APEx wiki!
 * [Cobalt-Steel](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Equipment-Tiers#cobalt-steel)
 * [Infused Gemstone](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Equipment-Tiers#infused-gemstone)
 * [Tungsten-Carbide](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Equipment-Tiers#tungsten-carbide)
-* [Data Tables](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Equipment-Tiers#tables---equipment-data)
+* [TABLES - Equipment Data](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Equipment-Tiers#tables---equipment-data)
 
 ## [Items](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Items)
 * [Basic Materials](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Items#basic-material-items)
