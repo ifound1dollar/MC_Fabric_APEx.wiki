@@ -10,7 +10,7 @@ Welcome to the MC_Fabric_APEx wiki!
 
 ## [Blocks](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Blocks)
 * [Ores](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Blocks#ore-blocks)
-* [Decorative/Storage](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Blocks#decorativestorage-blocks)
+* [Decorative/Storage](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Blocks#decorative--storage-blocks)
 
 ## [Equipment Tiers](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Equipment-Tiers)
 * [Bronze](https://github.com/ifound1dollar/MC_Fabric_APEx/wiki/Equipment-Tiers#bronze-early-game)
