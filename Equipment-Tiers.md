@@ -7,10 +7,10 @@ NOTE: Each section below outlines the basic features of the tier, as well as not
 # BRONZE (early-game)
 Bronze equipment, crafted from Copper and Tin, is and early-game tier meant to be a direct alternative to Iron with the goal of alleviating Iron shortages early in the game. Bronze equipment includes all tools, weapons, and armors available as Iron.
 
-### Stats
+**Stats**
 * Identical to Iron
 
-### Recipes
+**Recipes**
 * Directly crafted using Bronze Ingots
 
 ***
