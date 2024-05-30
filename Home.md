@@ -23,6 +23,11 @@ Welcome to the MC_Fabric_APEx wiki!
 * [Misc. Items](LINK)
 * [Trophy Items](LINK)
 
+## [Loot Chests](LINK)
+* [Low-quality Loot](LINK)
+* [Medium-quality Loot](LINK)
+* [High-quality Loot](LINK)
+
 ## [Mobs](LINK)
 * [Mysterious Specter](LINK)
 * [Obsidian Golem](LINK)
