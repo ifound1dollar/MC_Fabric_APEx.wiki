@@ -9,12 +9,11 @@ The Mysterious Specter is rumored to roam the world in the dead of the night, bu
 * Extremely high Health and Attack damage
 
 **Immunities**
-* Poison, Wither, and Fire immune
-* Partially knockback resistant
+* Poison, Wither, and Fire, and knockback immune
 
 **Mechanics**
 * Cursed aura Weakens and Hungers all nearby creatures
-* Cursed attacks may Wither the target on-hit for 4s
+* Cursed attacks may Wither the target on-hit for 4s (Wither level increases as Mob health decreases)
 * If it cannot attack its target for at least 3 consecutive seconds, it may Slow and Weaken all nearby creatures then dash toward its target
 
 **_Drops_**
@@ -34,6 +33,7 @@ Obsidian Golems and Iron Golems evolved alongside each other over eons, drawing 
 
 **Mechanics**
 * Concussive blows may Blind or Slow the target on-hit for 4s
+* Attacks may set the target on Fire for 4s (chance increases as Health decreases)
 * If it cannot attack its target for at least 3 consecutive seconds, it may Blind and Slow all nearby creatures then teleport directly to its target
 
 **_Drops_**
