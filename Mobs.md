@@ -33,7 +33,7 @@ Obsidian Golems and Iron Golems evolved alongside each other over eons, drawing 
 
 **Mechanics**
 * Concussive blows may Blind or Slow the target on-hit for 4s
-* Attacks may set the target on Fire for 4s (chance increases as Health decreases)
+* Attacks may set the target on Fire for 4s (chance increases as Mob health decreases)
 * If it cannot attack its target for at least 3 consecutive seconds, it may Blind and Slow all nearby creatures then teleport directly to its target
 
 **_Drops_**
