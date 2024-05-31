@@ -17,7 +17,7 @@
 * Used to craft Infused Gemstone, the upgrade ingredient for Infused Gemstone equipment
 
 **Tin Ore**
-* Common frequency (like Iron), found between y = -16 and y = 96, in veins up to size 8
+* Common frequency (like Iron), found between y = -32 and y = 112, in veins up to size 8
 * Used as Iron alternative in many recipes (ex. Bucket, Shears) and to craft Bronze
 
 **Tungsten Ore**
