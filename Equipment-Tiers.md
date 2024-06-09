@@ -1,4 +1,4 @@
-Five new equipment tiers have been introduced: One early-game tier, one mid-game tier, and three powerful end-game tiers with special effects and behaviors. These end-game tiers are more powerful than Netherite and thus are more difficult to acquire by comparison. All new end-game tier equipment items are immune to Fire, Lava, and Explosions when in dropped item form (Entities on the ground).
+Five new equipment tiers have been introduced: One early-game tier, one mid-game tier, and three powerful end-game tiers with special effects and behaviors. These end-game tiers are more powerful than Netherite and thus are more difficult to acquire by comparison. All new end-game tier equipment items are immune to Fire and Lava when in dropped item form (Entities on the ground), just like Netherite.
 
 NOTE: Each section below outlines the basic features of the tier, as well as notable stat differences when compared to similar vanilla equipment tiers. Detailed stats are outline in detail in the **TABLES** section at the bottom of this page.
 
