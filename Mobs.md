@@ -38,4 +38,4 @@ Obsidian Golems and Iron Golems evolved alongside each other over eons, drawing 
 
 **_Drops_**
 * _Drops a Molten Core when slain by a player._
-* _TROPHY: If slain with a Tungsten-Carbide Battleaxe enchanted with Sharpness V, drops the Obsidian Dust trophy item and grants its achievement.
+* _TROPHY: If slain with a Tungsten-Carbide Battleaxe enchanted with Sharpness V, drops the Obsidian Dust trophy item and grants its achievement._
