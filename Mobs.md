@@ -9,7 +9,7 @@ The Mysterious Specter is rumored to roam the world in the dead of the night, bu
 * Extremely high Health and Attack damage
 
 **Immunities**
-* Poison, Wither, and Fire, and knockback immune
+* Poison, Wither, Fire, and knockback immune
 
 **Mechanics**
 * Cursed aura Weakens and Hungers all nearby creatures
