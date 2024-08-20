@@ -56,7 +56,7 @@ NOTE: Each section below outlines the basic features of the tier, as well as not
 * All equipment has very high enchantability
 
 **Special Characteristics**
-* All Infused Gemstone equipment can receive the Mending enchantment directly from an Enchanting Table, ignoring the treasure-only requirement.
+* High enchantability allows Infused Gemstone equipment to easily receive rare enchantments like Fortune, Silk Touch, Looting, etc. with fewer tries.
 
 **Additional Effects**
 * Tools and weapons Wither the target on-hit for 4s
