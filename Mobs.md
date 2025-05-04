@@ -3,7 +3,7 @@ Two new boss Mobs are introduced by APEx, both of which are required for upgradi
 ***
 
 # Mysterious Specter
-The Mysterious Specter is rumored to roam the world in the dead of the night, but curiously only above ground. Not much is known about these creatures, but all who have seen them report a constant feeling of weakness and hunger. One thing is known for certain, however: No on ewho has attempted to dispel one of these specters has returned alive.
+The Mysterious Specter is rumored to roam the world in the dead of the night, but curiously only above ground. Not much is known about these creatures, but all who have seen them report a constant feeling of weakness and hunger. One thing is known for certain, however: No one who has attempted to dispel one of these specters has returned alive.
 
 **Stats**
 * Extremely high Health and Attack damage
