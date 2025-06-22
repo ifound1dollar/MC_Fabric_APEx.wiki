@@ -1,7 +1,7 @@
 ![main overview with text](https://github.com/ifound1dollar/MC_Fabric_APEx/assets/70394552/4e20444a-6a06-4ff8-8d70-f8a6619c098e)
 
 
-Welcome to the MC_Fabric_APEx wiki!
+Welcome to the APEx - A Proper Equipment expansion wiki!
 
 # Table of Contents
 
