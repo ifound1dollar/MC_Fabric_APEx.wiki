@@ -77,8 +77,8 @@ NOTE: Each section below outlines the basic features of the tier, as well as not
 * Very high attack damage allows weapons (Axe, Battleaxe, Sword) to easily one-shot many hostile Mobs
 
 **Additional Effects**
-* Tools and weapons Slow the target on-hit for 4s
-* Wearing a full set of Tungsten-Carbide armor grants Slowness and Levitation immunity to the wearer
+* Tools and weapons Weaken the target on-hit for 4s
+* Wearing a full set of Tungsten-Carbide armor grants Weakness and Levitation immunity to the wearer
 
 **Recipes**
 * Upgraded from Diamond equipment at a Smithing Table using a Tungsten-Carbide Ingot and a Tungsten-Carbide Upgrade Template
