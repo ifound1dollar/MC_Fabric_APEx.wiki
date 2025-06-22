@@ -55,7 +55,7 @@ NOTE: Each section below outlines the basic features of the tier, as well as not
 * All equipment has very high enchantability
 
 **Special Characteristics**
-* High enchantability allows Infused Gemstone equipment to easily receive rare enchantments like Fortune, Silk Touch, Looting, etc. with fewer tries.
+* High enchantability allows Infused Gemstone equipment to easily receive rare enchantments like Fortune, Silk Touch, Looting, etc. with fewer tries
 
 **Additional Effects**
 * Tools and weapons Wither the target on-hit for 4s
@@ -90,6 +90,6 @@ Below are three tables detailing each equipment item of all vanilla and new APEx
 
 ![stats tools_weapons general](https://github.com/user-attachments/assets/efd6a3f1-ca34-4a89-b7d9-3b850ec2c937)
 
-![stats tools_weapons damage_speed](https://github.com/user-attachments/assets/cdb25943-0f9b-4ae2-b7be-20602bb38381)
+![stats tools_weapons damage_speed](https://github.com/user-attachments/assets/fc07b0d4-c458-4f13-b292-6751cdf10921)
 
 ![stats armor general](https://github.com/user-attachments/assets/9d5904c6-8b73-4c88-ad79-bcb3708c753b)
