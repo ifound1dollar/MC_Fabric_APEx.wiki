@@ -18,7 +18,7 @@ The Mysterious Specter is rumored to roam the world in the dead of the night, bu
 * If it has not attacked for at least 7.5 consecutive seconds, it will also instantly Wither and damage all nearby players
 
 **_Drops_**
-* _Drops a Handful of Stardust when slain by a player._
+* _Drops a Handful of Stardust (required for Infused Gemstone equipment) when slain by a player._
 * _TROPHY: If slain with a Cobalt-Steel, Infused Gemstone, Netherite, or Tungsten-Carbide Hoe, drops the Ominous Letter trophy item and grants its achievement._
 
 ***
@@ -38,5 +38,5 @@ Obsidian Golems and Iron Golems evolved alongside each other over eons, drawing 
 * If players are hiding outside of view, the Obsidian Golem will also release a violent fiery burst that instantly ignites and damages all nearby players
 
 **_Drops_**
-* _Drops a Molten Core when slain by a player._
+* _Drops a Molten Core (required for Cobalt-Steel and Tungsten-Carbide equipment) when slain by a player._
 * _TROPHY: If slain with a Tungsten-Carbide Battleaxe enchanted with Sharpness V, drops the Obsidian Dust trophy item and grants its achievement._
