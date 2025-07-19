@@ -6,7 +6,8 @@ Two new boss Mobs are introduced by APEx, both of which are required for upgradi
 The Mysterious Specter is rumored to roam the world in the dead of the night, but curiously only above ground. Not much is known about these creatures, but all who have seen them report a constant feeling of weakness and hunger. One thing is known for certain, however: No one who has attempted to dispel one of these specters has returned alive.
 
 **Stats**
-* Extremely high Health and Attack damage
+* Extremely high Health (120) and Attack Damage (12)
+* Heals itself (1 heart / 2 health) on successful attack
 
 **Immunities**
 * Poison, Wither, Fire, and knockback immune
@@ -27,7 +28,8 @@ The Mysterious Specter is rumored to roam the world in the dead of the night, bu
 Obsidian Golems and Iron Golems evolved alongside each other over eons, drawing elements from the earth. However, unlike the Iron Golem which defends those who cannot defend themselves, the Obsidian Golem roams aimlessly through the deepest, darkest depths of the world. It proves a supremely powerful foe if engaged.
 
 **Stats**
-* Extremely high Health and Attack damage
+* Extremely high Health (120) and Attack Damage (12)
+* Very high armor, equivalent to a full set of endgame armor (20)
 
 **Immunities**
 * Poison, Fire, and knockback immune
