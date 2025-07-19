@@ -12,9 +12,10 @@ The Mysterious Specter is rumored to roam the world in the dead of the night, bu
 * Poison, Wither, Fire, and knockback immune
 
 **Mechanics**
-* Cursed aura Weakens and Hungers all nearby creatures
+* Cursed aura Weakens and Hungers all nearby players
 * Cursed attacks may Wither the target on-hit for 4s (Wither level increases as Mob health decreases)
-* If it cannot attack its target for at least 3 consecutive seconds, it may Slow and Weaken all nearby creatures then dash toward its target
+* If it cannot attack its target for at least 5 consecutive seconds, it may Blind and Slow all nearby players then dash toward its target
+* If it has not attacked for at least 7.5 consecutive seconds, it will also instantly Wither and damage all nearby players
 
 **_Drops_**
 * _Drops a Handful of Stardust when slain by a player._
@@ -29,12 +30,12 @@ Obsidian Golems and Iron Golems evolved alongside each other over eons, drawing 
 * Extremely high Health and Attack damage
 
 **Immunities**
-* Poison, Wither, Fire, and knockback immune
+* Poison, Fire, and knockback immune
 
 **Mechanics**
-* Concussive blows may Blind or Slow the target on-hit for 4s
-* Attacks may set the target on Fire for 4s (chance increases as Mob health decreases)
-* If it cannot attack its target for at least 3 consecutive seconds, it may Blind and Slow all nearby creatures then teleport directly to its target
+* On-attack, its molten body may set the target on Fire for 4s (chance increases as Mob health decreases)
+* If it cannot attack its target for at least 5 consecutive seconds, it may shoot a fireball at all nearby players
+* If players are hiding outside of view, the Obsidian Golem will also release a violent fiery burst that instantly ignites and damages all nearby players
 
 **_Drops_**
 * _Drops a Molten Core when slain by a player._
